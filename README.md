@@ -7,10 +7,12 @@ A collection of Java solutions to DSA problems, focusing on problem-solving, alg
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thedehalatha/DSA/tree/master/0001-two-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/thedehalatha/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thedehalatha/DSA/tree/master/0001-two-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/thedehalatha/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
 | ------- |
@@ -28,4 +30,8 @@ A collection of Java solutions to DSA problems, focusing on problem-solving, alg
 | ------- |
 | [0007-reverse-integer](https://github.com/thedehalatha/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/thedehalatha/DSA/tree/master/0009-palindrome-number) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/thedehalatha/DSA/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
