@@ -7,16 +7,19 @@ A collection of Java solutions to DSA problems, focusing on problem-solving, alg
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thedehalatha/DSA/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/thedehalatha/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thedehalatha/DSA/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/thedehalatha/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/thedehalatha/DSA/tree/master/0020-valid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -63,4 +66,20 @@ A collection of Java solutions to DSA problems, focusing on problem-solving, alg
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/thedehalatha/DSA/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
