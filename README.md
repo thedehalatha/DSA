@@ -18,6 +18,7 @@ A collection of Java solutions to DSA problems, focusing on problem-solving, alg
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/thedehalatha/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/thedehalatha/DSA/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/thedehalatha/DSA/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
